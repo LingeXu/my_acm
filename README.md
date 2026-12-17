@@ -18,22 +18,22 @@
 
 | 平台 | 已收录 | 备注 |
 |:---|:---:|:---|
-| [Luogu](https://www.luogu.com.cn/) | 394 题 | 主线 |
-| [Codeforces](https://codeforces.com/) | 84 题 | 单题归档 |
+| [Luogu](https://www.luogu.com.cn/) | 401 题 | 主线 |
+| [Codeforces](https://codeforces.com/) | 173 题 | 单题归档（170 题有非空代码） |
 | [Nowcoder](https://ac.nowcoder.com/) | 4 题 | 牛客练习 |
 | [MATIJI](https://www.matiji.net/) | 5 题 | 周/月赛 |
 | [PTA](https://pintia.cn/) | 17 题 | 课内平台，`L1` 7 题 / `L2` 10 题 |
 | [LeetCode](https://leetcode.cn/) | — | 休闲模式 |
 
-比赛归档都放在 `contest/`，共 **17 场 / 84 题**：
+比赛归档都放在 `contest/`，共 **17 场 / 81 题**：
 
 | 比赛 | 已收录 | 备注 |
 |:---|:---:|:---|
-| 2026 牛客暑期多校 | 8 场 / 26 题 | 多一层场次：`2026_牛客多校/第一场/题号/` |
+| 2026 牛客暑期多校 | 8 场 / 24 题 | 多一层场次：`2026_牛客多校/第一场/题号/` |
 | 2026 集训队个人赛 | 6 场 / 24 题 | `2026_集训队_MM.DD/题号/` |
 | 2026 CCPC 网络热身赛 | 2 场 / 11 题 | `2026_CCPC_热身赛1`、`热身赛2` |
 | 2026 CCPC 网络赛 | 4 题 | `2026_CCPC_网络赛/` |
-| 2026 ICPC Asia EC | 2 场 / 5 题 | `2026_ICPC_EC1`、`2026_ICPC_EC2` |
+| 2026 ICPC Asia EC | 2 场 / 4 题 | `2026_ICPC_EC1`、`2026_ICPC_EC2` |
 | 2026 ICPC 武汉 | 4 题 | `2026_ICPC_武汉/` |
 | 2025 ICPC 武汉 | 1 题 | `2025_ICPC_武汉/` |
 | 2026 SHUPC | 3 题 | 个人邀请赛 |
@@ -44,11 +44,11 @@
 
 | 内容 | 已收录 | 备注 |
 |:---|:---:|:---|
-| VP（虚拟参赛） | 46 场 / 182 份代码 | `vp/{ABC,Div2,Div3}/<场次>/` |
-| rt（正式 rating 场次） | 14 场 / 69 份代码 | `rt/{ABC,Div2,Div3}/<场次>/` |
+| VP（虚拟参赛） | 65 场 / 281 份代码 | `vp/{ABC,Div2,Div3}/<场次>/` |
+| rt（正式 rating 场次） | 19 场 / 96 份代码 | `rt/{ABC,Div2,Div3}/<场次>/` |
 | 模板库 | 92 个 | `templates/`，`.cpp` / `.sh` |
 
-> 统计口径：比赛按题目文件夹计 1 题，`vp/`、`rt/` 按代码文件计；统计于 2026-11-14。
+> 统计口径：比赛按题目文件夹计 1 题，`vp/`、`rt/` 按代码文件计（含空文件与多版本）；统计于 2026-12-17。按题号去重后约 1038 题，其中有非空代码的约 1011 题。
 
 ---
 
@@ -84,6 +84,7 @@ my_acm/
 ├── templates/                      # 模板库（92 个 .cpp/.sh；templates.txt、templates.pdf 为生成物）
 ├── tools/                          # 工具脚本（cph 归档、templates.txt 重建、模板 PDF 生成）
 ├── prompts/                        # AI Agent 配置
+├── talks/                          # 讲义与分享材料
 ├── .claude/                        # Claude Code 配置
 ├── STYLE.md                        # 个人码风文档（供 AI 对齐风格）
 └── README.md                       # 本文件
